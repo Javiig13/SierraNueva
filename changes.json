@@ -1,8 +1,25 @@
 {
   "schemaVersion": "1.0",
-  "generatedAtUtc": "2026-12-01T06:21:01.3449145+00:00",
-  "runId": "20261201T061718507Z",
+  "generatedAtUtc": "2026-12-02T06:05:00.6448219+00:00",
+  "runId": "20261202T055923575Z",
   "changes": [
+    {
+      "id": "change-5b6fd16a4e33c959",
+      "promotionId": "sn-1da891935c399b2d99c7",
+      "promotionName": "Residencial Montemilano - Bustarviejo",
+      "kind": "updated",
+      "detectedAtUtc": "2026-12-02T06:05:00.6448219+00:00",
+      "fields": [
+        {
+          "field": "priceFrom",
+          "previousValue": "349869"
+        },
+        {
+          "field": "priceTo",
+          "previousValue": "358050"
+        }
+      ]
+    },
     {
       "id": "change-3a142773d89493fb",
       "promotionId": "sn-f68a43a6ddb866df06ec",
