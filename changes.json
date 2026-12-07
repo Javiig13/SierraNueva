@@ -1,8 +1,27 @@
 {
   "schemaVersion": "1.0",
-  "generatedAtUtc": "2026-12-04T05:52:27.6631296+00:00",
-  "runId": "20261204T054844585Z",
+  "generatedAtUtc": "2026-12-07T06:01:13.5411537+00:00",
+  "runId": "20261207T055524342Z",
   "changes": [
+    {
+      "id": "change-bf12289d5f8ae287",
+      "promotionId": "sn-b59b6b9bed3ac506f665",
+      "promotionName": "La Finca de Los Pinarejos | Independientes F1",
+      "kind": "updated",
+      "detectedAtUtc": "2026-12-07T06:01:13.5411537+00:00",
+      "fields": [
+        {
+          "field": "priceFrom",
+          "previousValue": "775000",
+          "currentValue": "805000"
+        },
+        {
+          "field": "builtAreaMinSqm",
+          "previousValue": "255.77",
+          "currentValue": "261.96"
+        }
+      ]
+    },
     {
       "id": "change-8a7dae4e98c2d025",
       "promotionId": "sn-1da891935c399b2d99c7",
