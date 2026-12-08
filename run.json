@@ -1,27 +1,27 @@
 {
   "schemaVersion": "1.0",
-  "runId": "20261207T055524342Z",
-  "startedAtUtc": "2026-12-07T05:55:24.342142+00:00",
-  "finishedAtUtc": "2026-12-07T06:01:13.5939987+00:00",
-  "durationSeconds": 349.252,
+  "runId": "20261208T054913779Z",
+  "startedAtUtc": "2026-12-08T05:49:13.7793653+00:00",
+  "finishedAtUtc": "2026-12-08T05:53:29.256122+00:00",
+  "durationSeconds": 255.477,
   "status": "partialSuccess",
   "crawlerVersion": "1.0.0.0",
   "totalSources": 55,
-  "successfulSources": 43,
-  "failedSources": 12,
+  "successfulSources": 53,
+  "failedSources": 2,
   "skippedSources": 0,
-  "discoveredUrls": 43,
-  "fetchedUrls": 40,
+  "discoveredUrls": 53,
+  "fetchedUrls": 51,
   "skippedUrls": 0,
-  "extractedPromotions": 43,
+  "extractedPromotions": 54,
   "newPromotions": 0,
   "changedPromotions": 1,
   "warnings": [],
   "sourceResults": [
     {
       "sourceId": "altter-navata-nature",
-      "startedAtUtc": "2026-12-07T05:55:24.3890134+00:00",
-      "finishedAtUtc": "2026-12-07T05:55:26.7263619+00:00",
+      "startedAtUtc": "2026-12-08T05:49:13.8296203+00:00",
+      "finishedAtUtc": "2026-12-08T05:49:17.1878022+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -32,8 +32,8 @@
     },
     {
       "sourceId": "antaro-los-trigales",
-      "startedAtUtc": "2026-12-07T05:55:26.7264397+00:00",
-      "finishedAtUtc": "2026-12-07T05:55:28.1123097+00:00",
+      "startedAtUtc": "2026-12-08T05:49:17.187885+00:00",
+      "finishedAtUtc": "2026-12-08T05:49:18.8948109+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -44,8 +44,8 @@
     },
     {
       "sourceId": "antaro-prado-de-noria",
-      "startedAtUtc": "2026-12-07T05:55:28.1123113+00:00",
-      "finishedAtUtc": "2026-12-07T05:55:33.0395219+00:00",
+      "startedAtUtc": "2026-12-08T05:49:18.8948135+00:00",
+      "finishedAtUtc": "2026-12-08T05:49:23.7762074+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -56,8 +56,8 @@
     },
     {
       "sourceId": "apremya-puerta-villalba",
-      "startedAtUtc": "2026-12-07T05:55:33.0395239+00:00",
-      "finishedAtUtc": "2026-12-07T05:55:36.724279+00:00",
+      "startedAtUtc": "2026-12-08T05:49:23.7762099+00:00",
+      "finishedAtUtc": "2026-12-08T05:49:27.2694633+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -68,8 +68,8 @@
     },
     {
       "sourceId": "bimaran-arroyo-homes",
-      "startedAtUtc": "2026-12-07T05:55:36.7242809+00:00",
-      "finishedAtUtc": "2026-12-07T05:55:38.4697854+00:00",
+      "startedAtUtc": "2026-12-08T05:49:27.269466+00:00",
+      "finishedAtUtc": "2026-12-08T05:49:29.3952742+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -80,8 +80,8 @@
     },
     {
       "sourceId": "brosh-pinarejos-adosados-f1",
-      "startedAtUtc": "2026-12-07T05:55:38.4697889+00:00",
-      "finishedAtUtc": "2026-12-07T05:55:39.8139199+00:00",
+      "startedAtUtc": "2026-12-08T05:49:29.3952772+00:00",
+      "finishedAtUtc": "2026-12-08T05:49:31.2178014+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -92,8 +92,8 @@
     },
     {
       "sourceId": "brosh-pinarejos-adosados-f2",
-      "startedAtUtc": "2026-12-07T05:55:39.813922+00:00",
-      "finishedAtUtc": "2026-12-07T05:55:44.6658362+00:00",
+      "startedAtUtc": "2026-12-08T05:49:31.2178028+00:00",
+      "finishedAtUtc": "2026-12-08T05:49:35.9543795+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -104,8 +104,8 @@
     },
     {
       "sourceId": "brosh-pinarejos-independientes-f1",
-      "startedAtUtc": "2026-12-07T05:55:44.6658385+00:00",
-      "finishedAtUtc": "2026-12-07T05:55:49.486941+00:00",
+      "startedAtUtc": "2026-12-08T05:49:35.9543823+00:00",
+      "finishedAtUtc": "2026-12-08T05:49:40.7114861+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -116,8 +116,8 @@
     },
     {
       "sourceId": "brosh-pinarejos-independientes-f2-1",
-      "startedAtUtc": "2026-12-07T05:55:49.486943+00:00",
-      "finishedAtUtc": "2026-12-07T05:55:54.5365172+00:00",
+      "startedAtUtc": "2026-12-08T05:49:40.7114887+00:00",
+      "finishedAtUtc": "2026-12-08T05:49:45.7605397+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -128,8 +128,8 @@
     },
     {
       "sourceId": "brosh-villa-2-mostoles",
-      "startedAtUtc": "2026-12-07T05:55:54.536519+00:00",
-      "finishedAtUtc": "2026-12-07T05:55:59.5027546+00:00",
+      "startedAtUtc": "2026-12-08T05:49:45.7605432+00:00",
+      "finishedAtUtc": "2026-12-08T05:49:50.7601089+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -140,8 +140,8 @@
     },
     {
       "sourceId": "brosh-villa-6-navalcarnero-f1",
-      "startedAtUtc": "2026-12-07T05:55:59.502757+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:04.5193224+00:00",
+      "startedAtUtc": "2026-12-08T05:49:50.7601117+00:00",
+      "finishedAtUtc": "2026-12-08T05:49:55.7737804+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -152,8 +152,8 @@
     },
     {
       "sourceId": "brosh-villa-6-navalcarnero-f2",
-      "startedAtUtc": "2026-12-07T05:56:04.5193247+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:09.5053047+00:00",
+      "startedAtUtc": "2026-12-08T05:49:55.7737831+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:00.7605794+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -164,8 +164,8 @@
     },
     {
       "sourceId": "cambrija-viridiana",
-      "startedAtUtc": "2026-12-07T05:56:09.5053073+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:11.0604922+00:00",
+      "startedAtUtc": "2026-12-08T05:50:00.7605823+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:02.8109628+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -176,36 +176,32 @@
     },
     {
       "sourceId": "doce-fresnos-moralzarzal",
-      "startedAtUtc": "2026-12-07T05:56:11.0604935+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:11.4713266+00:00",
-      "status": "failed",
-      "urlsDiscovered": 0,
-      "urlsFetched": 0,
+      "startedAtUtc": "2026-12-08T05:50:02.8109645+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:03.9980736+00:00",
+      "status": "success",
+      "urlsDiscovered": 1,
+      "urlsFetched": 1,
       "urlsSkipped": 0,
-      "promotionsExtracted": 0,
+      "promotionsExtracted": 1,
       "warnings": [],
-      "errors": [
-        "El selector de contenido \u0027main [data-id=\u0027e4f1e29\u0027] [data-id=\u00277390b94\u0027]\u0027 no existe en \u0027https://docefresnos.es/\u0027."
-      ]
+      "errors": []
     },
     {
       "sourceId": "exxacon-living-natura",
-      "startedAtUtc": "2026-12-07T05:56:11.4713735+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:12.0806883+00:00",
-      "status": "failed",
-      "urlsDiscovered": 0,
-      "urlsFetched": 0,
+      "startedAtUtc": "2026-12-08T05:50:03.9980761+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:05.8347876+00:00",
+      "status": "success",
+      "urlsDiscovered": 1,
+      "urlsFetched": 1,
       "urlsSkipped": 0,
-      "promotionsExtracted": 0,
+      "promotionsExtracted": 1,
       "warnings": [],
-      "errors": [
-        "El selector de contenido \u0027main\u0027 no existe en \u0027https://www.exxacon.es/promocion/living-natura/\u0027."
-      ]
+      "errors": []
     },
     {
       "sourceId": "galivivienda-montelago",
-      "startedAtUtc": "2026-12-07T05:56:12.0806916+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:13.901844+00:00",
+      "startedAtUtc": "2026-12-08T05:50:05.8347914+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:08.2516008+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -216,8 +212,8 @@
     },
     {
       "sourceId": "galivivienda-villa-barbara",
-      "startedAtUtc": "2026-12-07T05:56:13.9018455+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:18.6056996+00:00",
+      "startedAtUtc": "2026-12-08T05:50:08.2516043+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:12.7983241+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -228,8 +224,8 @@
     },
     {
       "sourceId": "gemg-cielo-arroyomolinos",
-      "startedAtUtc": "2026-12-07T05:56:18.6057021+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:20.9420283+00:00",
+      "startedAtUtc": "2026-12-08T05:50:12.7983265+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:16.9166602+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -240,8 +236,8 @@
     },
     {
       "sourceId": "gilmar-quercus-dorf",
-      "startedAtUtc": "2026-12-07T05:56:20.9420296+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:22.3406233+00:00",
+      "startedAtUtc": "2026-12-08T05:50:16.9166625+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:18.746974+00:00",
       "status": "failed",
       "urlsDiscovered": 0,
       "urlsFetched": 0,
@@ -254,8 +250,8 @@
     },
     {
       "sourceId": "grupo-egido-novaciempozuelos",
-      "startedAtUtc": "2026-12-07T05:56:22.3406255+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:29.0899962+00:00",
+      "startedAtUtc": "2026-12-08T05:50:18.74703+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:20.7743569+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -266,78 +262,68 @@
     },
     {
       "sourceId": "grupo-impulsa-los-molinos",
-      "startedAtUtc": "2026-12-07T05:56:29.0899981+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:29.6342166+00:00",
-      "status": "failed",
-      "urlsDiscovered": 0,
-      "urlsFetched": 0,
+      "startedAtUtc": "2026-12-08T05:50:20.7743589+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:22.0439947+00:00",
+      "status": "success",
+      "urlsDiscovered": 1,
+      "urlsFetched": 1,
       "urlsSkipped": 0,
-      "promotionsExtracted": 0,
+      "promotionsExtracted": 1,
       "warnings": [],
-      "errors": [
-        "El selector de contenido \u0027.proyecto-proyecto-activo\u0027 no existe en \u0027https://www.impulsaproyectos.com/proyectos/los-molinos/\u0027."
-      ]
+      "errors": []
     },
     {
       "sourceId": "grupo-impulsa-los-molinos-ii",
-      "startedAtUtc": "2026-12-07T05:56:29.6342193+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:34.6333764+00:00",
-      "status": "failed",
-      "urlsDiscovered": 0,
-      "urlsFetched": 0,
+      "startedAtUtc": "2026-12-08T05:50:22.0439969+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:27.3977872+00:00",
+      "status": "success",
+      "urlsDiscovered": 1,
+      "urlsFetched": 1,
       "urlsSkipped": 0,
-      "promotionsExtracted": 0,
+      "promotionsExtracted": 1,
       "warnings": [],
-      "errors": [
-        "El selector de contenido \u0027.proyecto-proyecto-activo\u0027 no existe en \u0027https://www.impulsaproyectos.com/proyectos/los-molinos-2/\u0027."
-      ]
+      "errors": []
     },
     {
       "sourceId": "grupo-impulsa-montecillos",
-      "startedAtUtc": "2026-12-07T05:56:34.63338+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:39.6332725+00:00",
-      "status": "failed",
-      "urlsDiscovered": 0,
-      "urlsFetched": 0,
+      "startedAtUtc": "2026-12-08T05:50:27.3977895+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:32.3898652+00:00",
+      "status": "success",
+      "urlsDiscovered": 1,
+      "urlsFetched": 1,
       "urlsSkipped": 0,
-      "promotionsExtracted": 0,
+      "promotionsExtracted": 1,
       "warnings": [],
-      "errors": [
-        "El selector de contenido \u0027.elementor-element-7b188bb2 .elementor-widget-container \u003E p:nth-of-type(1)\u0027 no existe en \u0027https://www.impulsaproyectos.com/proyectos/impulsa-montecillos/\u0027."
-      ]
+      "errors": []
     },
     {
       "sourceId": "grupo-index-sierra-bonita",
-      "startedAtUtc": "2026-12-07T05:56:39.6332751+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:41.8875849+00:00",
+      "startedAtUtc": "2026-12-08T05:50:32.3898669+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:36.0490073+00:00",
       "status": "success",
       "urlsDiscovered": 1,
-      "urlsFetched": 0,
+      "urlsFetched": 1,
       "urlsSkipped": 0,
-      "promotionsExtracted": 0,
-      "warnings": [
-        "HTTP_NOT_MODIFIED: https://grupoindexmadrid.com/el-mirador-de-sierra-bonita-el-boalo"
-      ],
+      "promotionsExtracted": 1,
+      "warnings": [],
       "errors": []
     },
     {
       "sourceId": "grupo-insur-caliope",
-      "startedAtUtc": "2026-12-07T05:56:41.8875884+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:42.4149341+00:00",
-      "status": "failed",
-      "urlsDiscovered": 0,
-      "urlsFetched": 0,
+      "startedAtUtc": "2026-12-08T05:50:36.0490089+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:37.9838297+00:00",
+      "status": "success",
+      "urlsDiscovered": 1,
+      "urlsFetched": 1,
       "urlsSkipped": 0,
-      "promotionsExtracted": 0,
+      "promotionsExtracted": 1,
       "warnings": [],
-      "errors": [
-        "El selector de contenido \u0027#info \u003E .col-md-10.offset-md-1.mt-4.mb-2\u0027 no existe en \u0027https://grupoinsur.com/promocion-de-viviendas/chalet-obra-nueva-alcala-henares-insur-caliope\u0027."
-      ]
+      "errors": []
     },
     {
       "sourceId": "hercesa-nueva-ciudad-del-aire",
-      "startedAtUtc": "2026-12-07T05:56:42.4149368+00:00",
-      "finishedAtUtc": "2026-12-07T05:56:43.5030994+00:00",
+      "startedAtUtc": "2026-12-08T05:50:37.9838316+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:39.4029697+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -348,22 +334,20 @@
     },
     {
       "sourceId": "inara-residencial-el-boalo",
-      "startedAtUtc": "2026-12-07T05:56:43.5031016+00:00",
-      "finishedAtUtc": "2026-12-07T05:57:24.11559+00:00",
-      "status": "failed",
-      "urlsDiscovered": 0,
-      "urlsFetched": 0,
+      "startedAtUtc": "2026-12-08T05:50:39.4029713+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:43.5371469+00:00",
+      "status": "success",
+      "urlsDiscovered": 1,
+      "urlsFetched": 1,
       "urlsSkipped": 0,
-      "promotionsExtracted": 0,
+      "promotionsExtracted": 1,
       "warnings": [],
-      "errors": [
-        "Tiempo de espera agotado al descargar \u0027https://www.inarahomes.com/inara-smart-homes-viviendas-eco-eficientes-e-innovadoras/\u0027."
-      ]
+      "errors": []
     },
     {
       "sourceId": "inmoglaciar-glaciar-arkanta",
-      "startedAtUtc": "2026-12-07T05:57:24.1155941+00:00",
-      "finishedAtUtc": "2026-12-07T05:57:24.7807471+00:00",
+      "startedAtUtc": "2026-12-08T05:50:43.5371478+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:44.4432594+00:00",
       "status": "failed",
       "urlsDiscovered": 0,
       "urlsFetched": 0,
@@ -376,8 +360,8 @@
     },
     {
       "sourceId": "kronos-krest",
-      "startedAtUtc": "2026-12-07T05:57:24.7807508+00:00",
-      "finishedAtUtc": "2026-12-07T05:57:25.8844017+00:00",
+      "startedAtUtc": "2026-12-08T05:50:44.4432624+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:45.9854102+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -388,8 +372,8 @@
     },
     {
       "sourceId": "kronos-mirage",
-      "startedAtUtc": "2026-12-07T05:57:25.8844032+00:00",
-      "finishedAtUtc": "2026-12-07T05:57:30.7993664+00:00",
+      "startedAtUtc": "2026-12-08T05:50:45.9854122+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:50.7968086+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -400,8 +384,8 @@
     },
     {
       "sourceId": "kronos-onix",
-      "startedAtUtc": "2026-12-07T05:57:30.7993696+00:00",
-      "finishedAtUtc": "2026-12-07T05:57:35.8573428+00:00",
+      "startedAtUtc": "2026-12-08T05:50:50.7968105+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:56.1116206+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -412,8 +396,8 @@
     },
     {
       "sourceId": "larvin-hernan-cortes",
-      "startedAtUtc": "2026-12-07T05:57:35.8573485+00:00",
-      "finishedAtUtc": "2026-12-07T05:57:55.4220808+00:00",
+      "startedAtUtc": "2026-12-08T05:50:56.1116272+00:00",
+      "finishedAtUtc": "2026-12-08T05:50:58.1719424+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -424,8 +408,8 @@
     },
     {
       "sourceId": "larvin-loeches",
-      "startedAtUtc": "2026-12-07T05:57:55.4220826+00:00",
-      "finishedAtUtc": "2026-12-07T05:57:56.4454024+00:00",
+      "startedAtUtc": "2026-12-08T05:50:58.1719462+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:02.611182+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -436,8 +420,8 @@
     },
     {
       "sourceId": "larvin-monte-villa",
-      "startedAtUtc": "2026-12-07T05:57:56.4454047+00:00",
-      "finishedAtUtc": "2026-12-07T05:58:01.4885924+00:00",
+      "startedAtUtc": "2026-12-08T05:51:02.6111896+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:07.6748123+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -448,8 +432,8 @@
     },
     {
       "sourceId": "larvin-residencial-48",
-      "startedAtUtc": "2026-12-07T05:58:01.4885936+00:00",
-      "finishedAtUtc": "2026-12-07T05:58:06.4743072+00:00",
+      "startedAtUtc": "2026-12-08T05:51:07.6748139+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:12.665648+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -460,8 +444,8 @@
     },
     {
       "sourceId": "larvin-rivas-zipi-zape",
-      "startedAtUtc": "2026-12-07T05:58:06.4743094+00:00",
-      "finishedAtUtc": "2026-12-07T05:58:11.8162182+00:00",
+      "startedAtUtc": "2026-12-08T05:51:12.6656504+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:17.9890738+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -472,8 +456,8 @@
     },
     {
       "sourceId": "llavedeoro-residencial-alcala",
-      "startedAtUtc": "2026-12-07T05:58:11.8162221+00:00",
-      "finishedAtUtc": "2026-12-07T05:58:12.3369786+00:00",
+      "startedAtUtc": "2026-12-08T05:51:17.9890765+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:19.0780917+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -484,8 +468,8 @@
     },
     {
       "sourceId": "los-pinarejos-p6",
-      "startedAtUtc": "2026-12-07T05:58:12.3369795+00:00",
-      "finishedAtUtc": "2026-12-07T05:58:13.1828842+00:00",
+      "startedAtUtc": "2026-12-08T05:51:19.0780942+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:20.3160753+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 0,
@@ -498,50 +482,46 @@
     },
     {
       "sourceId": "naiz-aceris-pozuelo",
-      "startedAtUtc": "2026-12-07T05:58:13.1828883+00:00",
-      "finishedAtUtc": "2026-12-07T05:58:53.7888152+00:00",
-      "status": "failed",
-      "urlsDiscovered": 0,
-      "urlsFetched": 0,
+      "startedAtUtc": "2026-12-08T05:51:20.3160783+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:22.1318243+00:00",
+      "status": "success",
+      "urlsDiscovered": 1,
+      "urlsFetched": 1,
       "urlsSkipped": 0,
-      "promotionsExtracted": 0,
+      "promotionsExtracted": 1,
       "warnings": [],
-      "errors": [
-        "Tiempo de espera agotado al descargar \u0027https://naizhomes.com/promociones/acerisdepozuelo/\u0027."
-      ]
+      "errors": []
     },
     {
       "sourceId": "naiz-pinea-pozuelo",
-      "startedAtUtc": "2026-12-07T05:58:53.7888201+00:00",
-      "finishedAtUtc": "2026-12-07T05:59:34.3933702+00:00",
-      "status": "failed",
-      "urlsDiscovered": 0,
-      "urlsFetched": 0,
+      "startedAtUtc": "2026-12-08T05:51:22.131826+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:27.3710636+00:00",
+      "status": "success",
+      "urlsDiscovered": 1,
+      "urlsFetched": 1,
       "urlsSkipped": 0,
-      "promotionsExtracted": 0,
+      "promotionsExtracted": 1,
       "warnings": [],
-      "errors": [
-        "Tiempo de espera agotado al descargar \u0027https://naizhomes.com/promociones/pineadepozuelo/\u0027."
-      ]
+      "errors": []
     },
     {
       "sourceId": "nevola-homes-guadalix",
-      "startedAtUtc": "2026-12-07T05:59:34.3933742+00:00",
-      "finishedAtUtc": "2026-12-07T05:59:40.8851109+00:00",
-      "status": "failed",
-      "urlsDiscovered": 0,
+      "startedAtUtc": "2026-12-08T05:51:27.371065+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:40.3145022+00:00",
+      "status": "success",
+      "urlsDiscovered": 1,
       "urlsFetched": 0,
       "urlsSkipped": 0,
       "promotionsExtracted": 0,
-      "warnings": [],
-      "errors": [
-        "El selector de contenido \u0027#promocion\u0027 no existe en \u0027https://nevolahomes.com/\u0027."
-      ]
+      "warnings": [
+        "HTTP_NOT_MODIFIED: https://nevolahomes.com/"
+      ],
+      "errors": []
     },
     {
       "sourceId": "nuvare-claveles-zarzalejo",
-      "startedAtUtc": "2026-12-07T05:59:40.8851145+00:00",
-      "finishedAtUtc": "2026-12-07T05:59:43.3570541+00:00",
+      "startedAtUtc": "2026-12-08T05:51:40.3145062+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:42.7921785+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -552,8 +532,8 @@
     },
     {
       "sourceId": "nuvare-cumbres-navalafuente",
-      "startedAtUtc": "2026-12-07T05:59:43.3570561+00:00",
-      "finishedAtUtc": "2026-12-07T05:59:48.132381+00:00",
+      "startedAtUtc": "2026-12-08T05:51:42.7921796+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:48.2700183+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -564,8 +544,8 @@
     },
     {
       "sourceId": "premier-residencial-ilion",
-      "startedAtUtc": "2026-12-07T05:59:48.1323866+00:00",
-      "finishedAtUtc": "2026-12-07T05:59:49.0253303+00:00",
+      "startedAtUtc": "2026-12-08T05:51:48.2700197+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:49.5827161+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -576,8 +556,8 @@
     },
     {
       "sourceId": "quinta-manzanares",
-      "startedAtUtc": "2026-12-07T05:59:49.0253328+00:00",
-      "finishedAtUtc": "2026-12-07T05:59:49.3342625+00:00",
+      "startedAtUtc": "2026-12-08T05:51:49.5827188+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:49.8719966+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -588,8 +568,8 @@
     },
     {
       "sourceId": "residencial-alpedrete-la-bellota",
-      "startedAtUtc": "2026-12-07T05:59:49.3342645+00:00",
-      "finishedAtUtc": "2026-12-07T05:59:53.0315308+00:00",
+      "startedAtUtc": "2026-12-08T05:51:49.871998+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:53.670897+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -600,8 +580,8 @@
     },
     {
       "sourceId": "residencial-montemilano-bustarviejo",
-      "startedAtUtc": "2026-12-07T05:59:53.031533+00:00",
-      "finishedAtUtc": "2026-12-07T05:59:53.4304555+00:00",
+      "startedAtUtc": "2026-12-08T05:51:53.6708979+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:54.2333043+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -612,8 +592,8 @@
     },
     {
       "sourceId": "soldit-nuevo-brunete",
-      "startedAtUtc": "2026-12-07T05:59:53.4304582+00:00",
-      "finishedAtUtc": "2026-12-07T05:59:55.0884611+00:00",
+      "startedAtUtc": "2026-12-08T05:51:54.2333058+00:00",
+      "finishedAtUtc": "2026-12-08T05:51:56.2079916+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -624,8 +604,8 @@
     },
     {
       "sourceId": "stance-essentia-galapagar",
-      "startedAtUtc": "2026-12-07T05:59:55.0884634+00:00",
-      "finishedAtUtc": "2026-12-07T06:00:03.0032586+00:00",
+      "startedAtUtc": "2026-12-08T05:51:56.2079934+00:00",
+      "finishedAtUtc": "2026-12-08T05:52:05.6697348+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -636,8 +616,8 @@
     },
     {
       "sourceId": "trinosa-bonart",
-      "startedAtUtc": "2026-12-07T06:00:03.0032603+00:00",
-      "finishedAtUtc": "2026-12-07T06:00:07.5540753+00:00",
+      "startedAtUtc": "2026-12-08T05:52:05.6697369+00:00",
+      "finishedAtUtc": "2026-12-08T05:52:18.2056121+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -648,8 +628,8 @@
     },
     {
       "sourceId": "trinosa-etria",
-      "startedAtUtc": "2026-12-07T06:00:07.554077+00:00",
-      "finishedAtUtc": "2026-12-07T06:00:12.6897705+00:00",
+      "startedAtUtc": "2026-12-08T05:52:18.2056139+00:00",
+      "finishedAtUtc": "2026-12-08T05:52:27.1760332+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -660,8 +640,8 @@
     },
     {
       "sourceId": "unicohomes-quercus-brunete",
-      "startedAtUtc": "2026-12-07T06:00:12.6897727+00:00",
-      "finishedAtUtc": "2026-12-07T06:00:13.4153384+00:00",
+      "startedAtUtc": "2026-12-08T05:52:27.176034+00:00",
+      "finishedAtUtc": "2026-12-08T05:52:28.3374556+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -672,8 +652,8 @@
     },
     {
       "sourceId": "vesari-cuarteto",
-      "startedAtUtc": "2026-12-07T06:00:13.4153399+00:00",
-      "finishedAtUtc": "2026-12-07T06:00:14.264077+00:00",
+      "startedAtUtc": "2026-12-08T05:52:28.3374571+00:00",
+      "finishedAtUtc": "2026-12-08T05:52:29.3658762+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -684,8 +664,8 @@
     },
     {
       "sourceId": "vesari-el-tomillar",
-      "startedAtUtc": "2026-12-07T06:00:14.264079+00:00",
-      "finishedAtUtc": "2026-12-07T06:00:44.2821042+00:00",
+      "startedAtUtc": "2026-12-08T05:52:29.3658781+00:00",
+      "finishedAtUtc": "2026-12-08T05:52:59.169377+00:00",
       "status": "success",
       "urlsDiscovered": 1,
       "urlsFetched": 1,
@@ -696,22 +676,20 @@
     },
     {
       "sourceId": "vesari-luar-robledo",
-      "startedAtUtc": "2026-12-07T06:00:44.2821069+00:00",
-      "finishedAtUtc": "2026-12-07T06:01:13.5349818+00:00",
+      "startedAtUtc": "2026-12-08T05:52:59.1693792+00:00",
+      "finishedAtUtc": "2026-12-08T05:53:29.1675406+00:00",
       "status": "success",
       "urlsDiscovered": 1,
-      "urlsFetched": 0,
+      "urlsFetched": 1,
       "urlsSkipped": 0,
-      "promotionsExtracted": 0,
-      "warnings": [
-        "HTTP_NOT_MODIFIED: https://www.vesari.info/robledo"
-      ],
+      "promotionsExtracted": 1,
+      "warnings": [],
       "errors": []
     }
   ],
   "dataFreshness": {
     "oldestSourceCheckUtc": "2026-07-24T23:20:07.3173777+00:00",
-    "newestSourceCheckUtc": "2026-12-07T06:01:13.5411537+00:00",
+    "newestSourceCheckUtc": "2026-12-08T05:53:29.1761015+00:00",
     "isStale": false,
     "staleAfterHours": 36
   },
