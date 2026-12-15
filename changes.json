@@ -1,8 +1,27 @@
 {
   "schemaVersion": "1.0",
-  "generatedAtUtc": "2026-12-10T05:58:05.5505768+00:00",
-  "runId": "20261210T055414897Z",
+  "generatedAtUtc": "2026-12-15T06:07:40.7445393+00:00",
+  "runId": "20261215T060333940Z",
   "changes": [
+    {
+      "id": "change-b13f8ff80fae1d1b",
+      "promotionId": "sn-6de44b8d71d8b1d65280",
+      "promotionName": "Residencial Ili\u00F3n, pisos en Alcal\u00E1 de Henares - Premier Inmobiliaria | Premier Inmobiliaria",
+      "kind": "updated",
+      "detectedAtUtc": "2026-12-15T06:07:40.7445393+00:00",
+      "fields": [
+        {
+          "field": "priceFrom",
+          "previousValue": "325900",
+          "currentValue": "328900"
+        },
+        {
+          "field": "priceTo",
+          "previousValue": "615900",
+          "currentValue": "622900"
+        }
+      ]
+    },
     {
       "id": "change-96272e0da27f78f2",
       "promotionId": "sn-1da891935c399b2d99c7",
